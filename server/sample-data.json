@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Rahul Kumar",
+    "email": "rahul@gmail.com",
+    "title": "Water Leakage Issue",
+    "description": "Water pipeline damaged near market area causing heavy leakage and road flooding.",
+    "category": "Water Supply",
+    "location": "Ghaziabad",
+    "status": "Pending"
+  },
+  {
+    "name": "Priya Sharma",
+    "email": "priya@example.com",
+    "title": "Garbage not collected",
+    "description": "Garbage has not been collected for five days near the residential block.",
+    "category": "Sanitation",
+    "location": "Noida",
+    "status": "Pending"
+  },
+  {
+    "name": "Aman Verma",
+    "email": "aman@example.com",
+    "title": "Streetlight not working",
+    "description": "Streetlight near sector gate is not working at night and the area feels unsafe.",
+    "category": "Electricity",
+    "location": "Delhi",
+    "status": "In Progress"
+  }
+]
+
